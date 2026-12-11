@@ -9,11 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+This thing will swirl
 
 ## How to test
 
-Explain how to use your project
+Pin 0 set high = fast
+Pin 1 set high = reverse swirl dir
 
 ## External hardware
 
